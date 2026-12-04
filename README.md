@@ -4,115 +4,81 @@
 
 <h1>ことば</h1>
 
-<p><sub>言葉を、少しずつ。</sub></p>
-
 <p>
   JLPT N5–N1 · 7811 词 · 15056 段发音<br/>
-  离线优先，复习交给 FSRS-5
+  基于Flutter开发的日语背单词软件
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/release-v21-8a6d3b?style=flat-square" alt="release" />
-  <img src="https://img.shields.io/badge/platform-Android%207.0%2B-6b7b8c?style=flat-square" alt="platform" />
-  <img src="https://img.shields.io/badge/words-7811-7c8b5a?style=flat-square" alt="words" />
-  <img src="https://img.shields.io/badge/Flutter-3.44-02569B?style=flat-square" alt="flutter" />
+  <a href="https://github.com/Kasumisann/Kotoba/releases/tag/v21onpublish">
+    <img src="https://img.shields.io/badge/release-v21-2ea44f" alt="release" />
+  </a>
+  <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white" alt="android" />
+  <img src="https://img.shields.io/badge/Flutter-3.44-02569B?logo=flutter&logoColor=white" alt="flutter" />
+  <img src="https://img.shields.io/badge/words-7811-8a6d3b" alt="words" />
+  <a href="https://github.com/Kasumisann/Kotoba/releases">
+    <img src="https://img.shields.io/badge/GitHub-Releases-181717?logo=github&logoColor=white" alt="github" />
+  </a>
 </p>
 
 </div>
 
 ---
 
-## 一句话
+## 说明
 
-一个不催你的日语背词 App。
+已支持的平台：
 
-没有排行榜，没有打卡提醒，也没有"连续 365 天"的勋章。打开，学十个词，合上。第二天它会记得你停在哪儿。
+- Android 7.0+
 
-复习什么时候来，由 FSRS-5 安排：会的词隔得久，错的词回来得快。
+需要自行配备日文输入法
 
-## 一个词，五道关
+## 简介
 
-| | 动作 | 屏幕上会出现什么 |
-|---|---|---|
-| 认 | 看词，想意思 | 词、读音和一句例句 |
-| 辨 | 再认一次，不给例句 | 只有词，四个释义里挑一个 |
-| 读 | 听发音，选假名 | 读音被藏起来，四个假名里选 |
-| 听 | 只听声音，选意思 | 屏幕上不出现词 |
-| 写 | 把假名拼出来 | 拼错会亮出正确写法，再读一遍 |
+ことば 是一个面向 JLPT N5–N1 的日语词汇学习应用，使用 Flutter 开发。
 
-五个动作走完，这个词才算"学过"。中间退出也没关系，下次点「学习」会接着上次的题。
+每个词条依次经过认词、辨义、读音、听音、拼写五个环节；复习时间由 FSRS-5 算法计算。
 
-## 一点设计
+## 功能
 
-七套配色，名字都取自日本传统色：胡粉与焦茶、月白与黛、若竹与常磐、藤色与白群、朱砂与胡粉、桜鼠与茜、墨与金茶。深色、浅色都有，随时换。
-
-词用明朝体，释义用黑体；假名注在汉字上方。还没作答的时候，长按某个选项，可以偷看它自己的释义——松手就收回去。
-
-## 关于声音
-
-发音不是在线合成，是提前生成好的 mp3：7811 个词、7245 句例句，一共 15056 段。
-
-为了不让安装包涨到 290MB，它们按级别拆成了五个离线包：
-
-| 级别 | 词音 | 句音 | 大小 | 下载 |
-|---|---|---|---|---|
-| N5 | 674 | 664 | 18 MB | [audio-n5.zip](https://github.com/Kasumisann/Kotoba/releases/download/v21onpublish/audio-n5.zip) |
-| N4 | 630 | 624 | 18 MB | [audio-n4.zip](https://github.com/Kasumisann/Kotoba/releases/download/v21onpublish/audio-n4.zip) |
-| N3 | 1659 | 1624 | 48 MB | [audio-n3.zip](https://github.com/Kasumisann/Kotoba/releases/download/v21onpublish/audio-n3.zip) |
-| N2 | 1778 | 1663 | 52 MB | [audio-n2.zip](https://github.com/Kasumisann/Kotoba/releases/download/v21onpublish/audio-n2.zip) |
-| N1 | 3070 | 2670 | 89 MB | [audio-n1.zip](https://github.com/Kasumisann/Kotoba/releases/download/v21onpublish/audio-n1.zip) |
+- 覆盖 JLPT N5–N1，共 7811 个词条，释义为中文并标注词性。
+- 五个学习环节：认词（附例句）、辨义（无例句）、读音（听音选假名）、听音（听音选义）、拼写（输入假名）。
+- 复习按 FSRS-5 的到期时间安排；新词按词书的随机顺序推进。
+- 支持中断续学、斩词、收藏、连续学习天数与学习统计。
+- 可选云同步（Supabase 账号），用于重装或更换设备后恢复学习记录。
 
 ## 安装
 
-1. 在手机上下载 [app-release.apk](https://github.com/Kasumisann/Kotoba/releases/download/v21onpublish/app-release.apk)（62.8 MB）；
-2. 系统提示"禁止安装未知应用"时，允许浏览器安装；
-3. 下载你正在学的那一级音频包（不下载也能用，发音会改用系统日语语音）；
-4. 打开 ことば → 设置 → **离线音频包** → 选级别 → **导入** → 选中 zip。
+1. 下载 [app-release.apk](https://github.com/Kasumisann/Kotoba/releases/download/v21onpublish/app-release.apk)（62.8 MB）并安装。系统提示"禁止安装未知应用"时，请允许浏览器安装。
+2. 下载与学习级别对应的离线音频包（可选，见下一节）。
+3. 打开 ことば，进入 **设置 → 离线音频包**，选择级别并导入 zip 文件。
 
-## 数据
+## 离线音频包
 
-默认只存在这台手机上。卸载、换机、重装，记录都会跟着走——除非在「账号与同步」里绑一个邮箱，把它接回来。
+安装包不包含词音与句音。音频按级别单独分发，导入后可完全离线播放原声；未导入时，应用使用系统日语语音朗读。
 
-云同步是可选的，只传学习记录。词库和音频不传。
+- **N5**：[audio-n5.zip](https://github.com/Kasumisann/Kotoba/releases/download/v21onpublish/audio-n5.zip)，18 MB，674 条词音、664 条句音
+- **N4**：[audio-n4.zip](https://github.com/Kasumisann/Kotoba/releases/download/v21onpublish/audio-n4.zip)，18 MB，630 条词音、624 条句音
+- **N3**：[audio-n3.zip](https://github.com/Kasumisann/Kotoba/releases/download/v21onpublish/audio-n3.zip)，48 MB，1659 条词音、1624 条句音
+- **N2**：[audio-n2.zip](https://github.com/Kasumisann/Kotoba/releases/download/v21onpublish/audio-n2.zip)，52 MB，1778 条词音、1663 条句音
+- **N1**：[audio-n1.zip](https://github.com/Kasumisann/Kotoba/releases/download/v21onpublish/audio-n1.zip)，89 MB，3070 条词音、2670 条句音
+
+## 数据与隐私
+
+- 学习记录默认仅保存在本机，不上传至任何服务器。
+- 云同步为可选功能，开启后仅上传学习记录，不包含词库与音频。
+- 卸载或更换设备会清除本地记录；如需保留，请先绑定邮箱账号进行同步。
 
 ## 更新
 
-新版本会发在 [Releases](https://github.com/Kasumisann/Kotoba/releases)。应用内检查更新还在做，暂时手动下载覆盖安装即可，学习记录不会丢。
+新版本发布在 [Releases](https://github.com/Kasumisann/Kotoba/releases) 页面。当前版本需手动下载并覆盖安装，学习记录不受影响；应用内检查更新功能尚在开发中。
 
 ## 出处
 
 - 词条：[JMdict](https://www.edrdg.org/jmdict/j_jmdict.html)（CC BY-SA 4.0）
 - 中文释义：TomoShi Open Data（CC BY-SA 4.0）
 - 级别：OpenJLPT（CC BY-SA 4.0，参考级别）
-- 例句：JMdict 例句 + Tatoeba 中文
+- 例句：JMdict 例句与 Tatoeba 中文
 - 发音：edge-tts（ja-JP-NanamiNeural）
 
-本仓库只用来放安装包和更新清单。
-
-<details>
-<summary>装完没有声音？</summary>
-
-两种办法：在「设置 → 离线音频包」导入对应级别的 zip；或者确认手机系统里装了日语语音（设置 → 语言与输入 → 文字转语音 → 日语）。前者是提前录好的原声，后者是系统合成。
-</details>
-
-<details>
-<summary>为什么 APK 和音频要分开下？</summary>
-
-7811 个词、7245 句例句的 mp3 加起来 225MB。全塞进安装包，每次更新都要重下 290MB。按级别拆开后，安装包只有 63MB，音频包装一次就够。
-</details>
-
-<details>
-<summary>需要联网吗？</summary>
-
-背词、发音、统计都不需要。只有两件事会用到网络：可选的邮箱云同步，以及以后的应用内更新检查。
-</details>
-
-<details>
-<summary>怎么换词书？</summary>
-
-首页点「修改」，选 N5–N1 任一级别。已学记录按词保留，换书不会清空。
-</details>
-
-<div align="center">
-<sub>ことば — 言葉を、少しずつ。</sub>
-</div>
+本仓库用于分发安装包与更新清单。
