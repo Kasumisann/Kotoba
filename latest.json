@@ -1,0 +1,52 @@
+{
+  "versionCode": 21,
+  "versionName": "1.8.0-internal.9",
+  "apkUrl": "https://github.com/Kasumisann/Kotoba/releases/download/v21/app-release.apk",
+  "sha256": "97B666B96149F1556A71D009FC74E8CEA8179597F48F7E139E54FD4EB29793A7",
+  "size": 65817892,
+  "changelog": "音频改为按级别离线包，安装包从 289MB 降到 63MB；设置新增离线音频包导入。",
+  "minSupported": 1,
+  "publishedAt": "2026-12-04",
+  "packs": [
+    {
+      "id": "audio-n5",
+      "level": 5,
+      "version": 1,
+      "url": "https://github.com/Kasumisann/Kotoba/releases/download/v21/audio-n5.zip",
+      "bytes": 19319298,
+      "sha256": "e57dfe9a6c41b9bb6b9e4134be1d82290938adbb545517d057291b1d1763960a"
+    },
+    {
+      "id": "audio-n4",
+      "level": 4,
+      "version": 1,
+      "url": "https://github.com/Kasumisann/Kotoba/releases/download/v21/audio-n4.zip",
+      "bytes": 19058158,
+      "sha256": "2821f2ba579a9439e0ab840d0db8ee453678bb9d638596d44bf857455feec8ff"
+    },
+    {
+      "id": "audio-n3",
+      "level": 3,
+      "version": 1,
+      "url": "https://github.com/Kasumisann/Kotoba/releases/download/v21/audio-n3.zip",
+      "bytes": 50488766,
+      "sha256": "626af0d351b2e9e351eeb7eb10b1124cb7130f64c5abc69161ce17a2d6b2895a"
+    },
+    {
+      "id": "audio-n2",
+      "level": 2,
+      "version": 1,
+      "url": "https://github.com/Kasumisann/Kotoba/releases/download/v21/audio-n2.zip",
+      "bytes": 55097958,
+      "sha256": "18b7143ac2cf8007d66ba60a979022897e7ea2030b1d38c282556d78363ad091"
+    },
+    {
+      "id": "audio-n1",
+      "level": 1,
+      "version": 1,
+      "url": "https://github.com/Kasumisann/Kotoba/releases/download/v21/audio-n1.zip",
+      "bytes": 93643926,
+      "sha256": "d0adabe2e3924822ff2bd7ca74280e688c3f22d3e9e975a1ea9d815a90f07efc"
+    }
+  ]
+}
