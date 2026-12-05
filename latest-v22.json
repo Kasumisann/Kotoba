@@ -1,0 +1,52 @@
+{
+  "versionCode": 22,
+  "versionName": "1.8.0-internal.10",
+  "apkUrl": "https://github.com/Kasumisann/Kotoba/releases/download/v22/app-release.apk",
+  "sha256": "D1D3A1522F108AA2B087B13809B9DD1F5C14622C47CABE8AA67596681D3D13E3",
+  "size": 66047576,
+  "changelog": "底部两栏与「我」页；头像；默认主题月白·黛；应用内检查更新；音频包应用内下载。",
+  "minSupported": 1,
+  "publishedAt": "2026-12-04",
+  "packs": [
+    {
+      "id": "audio-n5",
+      "level": 5,
+      "version": 1,
+      "url": "https://github.com/Kasumisann/Kotoba/releases/download/v21onpublish/audio-n5.zip",
+      "bytes": 19319298,
+      "sha256": "e57dfe9a6c41b9bb6b9e4134be1d82290938adbb545517d057291b1d1763960a"
+    },
+    {
+      "id": "audio-n4",
+      "level": 4,
+      "version": 1,
+      "url": "https://github.com/Kasumisann/Kotoba/releases/download/v21onpublish/audio-n4.zip",
+      "bytes": 19058158,
+      "sha256": "2821f2ba579a9439e0ab840d0db8ee453678bb9d638596d44bf857455feec8ff"
+    },
+    {
+      "id": "audio-n3",
+      "level": 3,
+      "version": 1,
+      "url": "https://github.com/Kasumisann/Kotoba/releases/download/v21onpublish/audio-n3.zip",
+      "bytes": 50488766,
+      "sha256": "626af0d351b2e9e351eeb7eb10b1124cb7130f64c5abc69161ce17a2d6b2895a"
+    },
+    {
+      "id": "audio-n2",
+      "level": 2,
+      "version": 1,
+      "url": "https://github.com/Kasumisann/Kotoba/releases/download/v21onpublish/audio-n2.zip",
+      "bytes": 55097958,
+      "sha256": "18b7143ac2cf8007d66ba60a979022897e7ea2030b1d38c282556d78363ad091"
+    },
+    {
+      "id": "audio-n1",
+      "level": 1,
+      "version": 1,
+      "url": "https://github.com/Kasumisann/Kotoba/releases/download/v21onpublish/audio-n1.zip",
+      "bytes": 93643926,
+      "sha256": "d0adabe2e3924822ff2bd7ca74280e688c3f22d3e9e975a1ea9d815a90f07efc"
+    }
+  ]
+}
