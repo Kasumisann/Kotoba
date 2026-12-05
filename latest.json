@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "0.8.23-alpha",
-  "apkUrl": "https://github.com/Kasumisann/Kotoba/releases/download/v0.8.23-alpha/kotoba-0.8.23-alpha.apk",
-  "sha256": "13162595F5A8E83A2EAE236B1BD1DE295D81C2A4189FE5FDDBE40A96B091E674",
+  "versionCode": 24,
+  "versionName": "0.8.24-alpha",
+  "apkUrl": "https://github.com/Kasumisann/Kotoba/releases/download/v0.8.24-alpha/kotoba-0.8.24-alpha.apk",
+  "sha256": "00B55FD40F45CA275C1DA6EE047DBD185A9DAF685F025B9EC70F7C6A9A1E9B1E",
   "size": 66181996,
   "changelog": "万言叶：结算页动画、后台下载不中断、提示音改为木鱼/拍子木/梵鐘。",
   "minSupported": 1,
