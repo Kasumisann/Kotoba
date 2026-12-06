@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
+  "versionCode": 30,
   "versionName": "0.9.1-alpha",
   "apkUrl": "https://github.com/Kasumisann/Yorozu-Kotoba/releases/download/v0.9.1-alpha/kotoba-0.9.1-alpha.apk",
-  "sha256": "2FEC599A3393F24DCA074F89637D1289CC777638DF6664A8DECFD7D4A4CE9F44",
+  "sha256": "E5CC26F3049B6F5039C7F5C0D88F60DB56410414FD7DDCEE54D3BB63A5C3685C",
   "size": 68255401,
   "changelog": "万言叶：结算页动画、后台下载不中断、提示音改为木鱼/拍子木/梵鐘。",
   "minSupported": 1,
